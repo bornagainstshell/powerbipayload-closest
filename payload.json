@@ -1,0 +1,23 @@
+{
+  "displayName": "Report 1",
+  "description": "A report description.",
+  "definition": {
+    "parts": [
+      {
+        "path": "definition.pbir",
+        "payload": "eyJ2ZXJzaW9uIjoiMS4wIiwiZGF0YXNldFJlZmVyZW5jZSI6eyJieUNvbm5lY3Rpb24iOnsiY29ubmVjdGlvblN0cmluZyI6IiIsInBiaVNlcnZpY2VNb2RlbElkIjpudWxsLCJwYmlNb2RlbFZpcnR1YWxTZXJ2ZXJOYW1lIjoicGJpc2VydmljZSIsInBiaU1vZGVsRGF0YWJhc2VOYW1lIjoiZDVkNzM4MTItNzBmYy00YjMyLTk1ZGUtMzFhNDFkNjk3NTdmIiwibmFtZSI6IlNlbWFudGljIE1vZGVsIiwiY29ubmVjdGlvblR5cGUiOiJwYmlTZXJ2aWNlTGl2ZSJ9fX0=",
+        "payloadType": "InlineBase64"
+      },
+      {
+        "path": "report.json",
+        "payload": "eyJjb25maWciOnt9LCJzZWN0aW9ucyI6W3siZGlzcGxheU5hbWUiOiJQYWdlMSIsInZpc3VhbENvbnRhaW5lcnMiOltdfV19",
+        "payloadType": "InlineBase64"
+      },
+      {
+        "path": ".platform",
+        "payload": "eyIkc2NoZW1hIjoiaHR0cHM6Ly9kZXZlbG9wZXIubWljcm9zb2Z0LmNvbS9qc29uLXNjaGVtYXMvZmFicmljL2dpdEludGVncmF0aW9uL3BsYXRmb3JtUHJvcGVydGllcy8yLjAuMC9zY2hlbWEuanNvbiIsIm1ldGFkYXRhIjp7InR5cGUiOiJSZXBvcnQiLCJkaXNwbGF5TmFtZSI6IlJlcG9ydCAxIn0sImNvbmZpZyI6eyJ2ZXJzaW9uIjoiMi4wIiwibG9naWNhbElkIjoiYWJjZGVmMTItMzQ1Ni03ODkwLWFiY2QtZWYxMjM0NTY3ODkwIn19",
+        "payloadType": "InlineBase64"
+      }
+    ]
+  }
+}
